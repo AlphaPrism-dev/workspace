@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "org": "AlphaPrism-dev",
+  "repos": [
+    {
+      "name": "prism-research",
+      "url": "https://github.com/AlphaPrism-dev/prism-research.git",
+      "branch": "main",
+      "sha": "1e0da8fee9954b35e16c287d1dce59a82ce7fb38",
+      "maintainers": [
+        "ivica00"
+      ],
+      "python_path": true
+    },
+    {
+      "name": "prism-loader",
+      "url": "https://github.com/AlphaPrism-dev/prism-loader.git",
+      "branch": "main",
+      "sha": "cfb013f40937f5be937189f3173a3ffd79b547b4",
+      "maintainers": [
+        "doughn0",
+        "ivica00"
+      ],
+      "python_path": true
+    },
+    {
+      "name": "prism-mods",
+      "url": "https://github.com/AlphaPrism-dev/prism-mods.git",
+      "branch": "main",
+      "sha": "cc73fca92dd2b947cfd0e92740fcb02654aa4f93",
+      "maintainers": [
+        "ivica00"
+      ],
+      "python_path": false
+    },
+    {
+      "name": "devices",
+      "url": "https://github.com/AlphaPrism-dev/devices.git",
+      "branch": "main",
+      "sha": "a35d191875c4b098a5a39ed027e98c8a2adab125",
+      "maintainers": [
+        "ivica00"
+      ],
+      "python_path": true
+    },
+    {
+      "name": "prism-manager",
+      "url": "https://github.com/AlphaPrism-dev/prism-manager.git",
+      "branch": "main",
+      "sha": "cbb4a1b5b6d7a2c1bfd936048bca6a0ed8f1b24a",
+      "maintainers": [
+        "alexscemo",
+        "ivica00"
+      ],
+      "python_path": true
+    },
+    {
+      "name": "look-lab",
+      "url": "https://github.com/AlphaPrism-dev/look-lab.git",
+      "branch": "main",
+      "sha": "e125d313995667ad138f7ff3293f4ab190bfa101",
+      "maintainers": [
+        "FokC352",
+        "ivica00"
+      ],
+      "python_path": false
+    },
+    {
+      "name": "website",
+      "url": "https://github.com/AlphaPrism-dev/website.git",
+      "branch": "main",
+      "sha": "e311f2e959d0b02686ed4b987607c41de3a369c0",
+      "maintainers": [
+        "Knallli",
+        "ivica00"
+      ],
+      "python_path": false
+    },
+    {
+      "name": "emulators",
+      "url": "https://github.com/AlphaPrism-dev/emulators.git",
+      "branch": "main",
+      "sha": "d3ff2f89a3f4311688fa1b97e746552d9bc35166",
+      "maintainers": [
+        "ivica00"
+      ],
+      "python_path": false
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Ignore all sibling repository clones (no Git submodules)
+/*/
+!.github/
+venv/
+.venv/
+__pycache__/
+*.pyc

@@ -38,3 +38,13 @@ if venv_dir.exists():
         pth.write_text("\n".join(paths) + "\n", encoding="utf-8")
         print(f"Wired shared Python paths in {pth}")
 PY
+
+# Research tools set themselves up (venv, host config, every tool's ensure_ready(); see
+# prism-research/docs/REPRODUCE_A6700.md). Set ALPHAPRISM_SKIP_RESEARCH_BOOTSTRAP=1 to skip.
+if [ -n "${ALPHAPRISM_SKIP_RESEARCH_BOOTSTRAP:-}" ]; then
+    echo "prism-research bootstrap skipped (ALPHAPRISM_SKIP_RESEARCH_BOOTSTRAP set)"
+elif [ -f "${WORKSPACE_ROOT}/prism-research/scripts/bootstrap.sh" ]; then
+    bash "${WORKSPACE_ROOT}/prism-research/scripts/bootstrap.sh"
+else
+    echo "warning: prism-research/scripts/bootstrap.sh not found; research tools not set up" >&2
+fi

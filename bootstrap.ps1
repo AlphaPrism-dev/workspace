@@ -91,4 +91,15 @@ if (-not $SkipPythonWiring) {
     }
 }
 
+# Research tools set themselves up (venv, host config, every tool's ensure_ready(); see
+# prism-research/docs/REPRODUCE_A6700.md). Set ALPHAPRISM_SKIP_RESEARCH_BOOTSTRAP=1 to skip.
+$researchBootstrap = Join-Path $WorkspaceRoot "prism-research\scripts\bootstrap.ps1"
+if ($env:ALPHAPRISM_SKIP_RESEARCH_BOOTSTRAP) {
+    Write-Host "prism-research bootstrap skipped (ALPHAPRISM_SKIP_RESEARCH_BOOTSTRAP set)"
+} elseif (Test-Path $researchBootstrap) {
+    & $researchBootstrap
+} else {
+    Write-Warning "prism-research\scripts\bootstrap.ps1 not found; research tools not set up"
+}
+
 Write-Host "`nAlphaPrism workspace ready at: $WorkspaceRoot" -ForegroundColor Green

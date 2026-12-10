@@ -26,3 +26,12 @@ git clone https://github.com/AlphaPrism-dev/workspace.git AlphaPrism
 cd AlphaPrism
 .\bootstrap.ps1
 ```
+
+## Research tools and inputs
+
+After cloning, both bootstrap scripts run `prism-research/scripts/bootstrap` (`.sh` or `.ps1`):
+it creates the research `venv/`, pins host paths and runs every research tool's `ensure_ready()`
+in dependency order (Rust crates, plugins, indexes, derived Ghidra projects, maps). The required
+inputs (ILCE-6700 firmware 2.00 / dump, Sony GPL kernel source, host tools) and their SHA-256 are
+listed in `prism-research/docs/REPRODUCE_A6700.md`; firmware identities are owned by `devices`.
+Set `ALPHAPRISM_SKIP_RESEARCH_BOOTSTRAP=1` to skip this step.
